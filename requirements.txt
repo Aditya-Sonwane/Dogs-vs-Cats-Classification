@@ -1,0 +1,5 @@
+# Running the app only (inference uses ONNX Runtime, no TensorFlow needed)
+streamlit>=1.40
+onnxruntime>=1.17
+numpy>=1.24
+pillow>=10.0
